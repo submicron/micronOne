@@ -1,0 +1,9 @@
+Files: NN-ep-title_v#.<ext> e.g. 01-chart-pages_v1.srt or 01-video_1080p_v1.mp4
+
+Date format when needed: YYYYMMDD (for exported files).
+
+Slug: nn-ep-short-slug for folders and internal URLs (lowercase, hyphens).
+
+Config files: prefix openhab_ and include component suffix: openhab_items.chart-pages.items, openhab_pages.chart-pages.json.
+
+
