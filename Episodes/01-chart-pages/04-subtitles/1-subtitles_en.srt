@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:08,000
+Hi everyone and welcome back to Domotixduino. I’m Marco, and in this new video of the OpenHAB in Pillole series we’ll look at part two of designing responsive layout pages.
+
+2
+00:00:08,000 --> 00:00:16,000
+In the previous video we built a responsive page using the table-style layout — rows and columns. That gives us more control over how the UI adapts to different devices.
+
+3
+00:00:16,000 --> 00:00:26,000
+Today we’ll finish the responsive topic by looking at the other layout mode: using cells and the Masonry block. We’ll pick up the example page from last time and complete it with responsive widgets.
+
+4
+00:00:26,000 --> 00:00:34,000
+Here we are on the OpenHAB screen. Let’s load the example page we created last time from the sidebar, open it in runtime and click Edit.
+
+5
+00:00:34,000 --> 00:00:42,000
+This is what we did previously: a responsive layout using rows and columns. Now we’ll populate the second data block we left empty last time.
+
+6
+00:00:42,000 --> 00:00:50,000
+We’ll insert cells, then populate the Masonry block with widgets, so we can see their behavior on different devices using the browser simulator.
+
+7
+00:00:50,000 --> 00:01:00,000
+Let’s start by populating the cells block — click Add cells in the second block. Add cells creates a new cell where we can insert a widget compatible with the cell layout.
+
+8
+00:01:00,000 --> 00:01:10,000
+The widget must be based on the OHCELL object. Cells don’t have special configuration like rows and columns — no breakpoint controls — because cells adapt automatically.
+
+9
+00:01:10,000 --> 00:01:18,000
+So I’ll add our cell-type widget, give the usual label and configure it. I’ll title it Cell 1 and choose an item to display a value — the ground floor energy consumption.
+
+10
+00:01:18,000 --> 00:01:26,000
+Now I’ll create the other cells using the YAML editor to go faster. I’ll create five cells, rename them and assign items.
+
+11
+00:01:26,000 --> 00:01:34,000
+For the last two I’ll pick the photovoltaic production and a real-time energy item — the item that calculates consumption minus production. It’s evening, so it will show consumption.
+
+12
+00:01:34,000 --> 00:01:42,000
+Okay, the cells are added. Let’s check everything works — perfect, we have a row of cells. I’m in desktop mode so they all fit in one row.
+
+13
+00:01:42,000 --> 00:01:50,000
+Before checking responsive behavior, let’s handle the Masonry block which might be hidden by the sidebar. We’ll go fullscreen to find it.
+
+14
+00:01:50,000 --> 00:01:58,000
+There’s Masonry. As you can see, Masonry has a layout very similar to the cells and behaves similarly.
+
+15
+00:01:58,000 --> 00:02:10,000
+The difference is Masonry lets us add more widgets to the block. Add the label, call it Masonry1, choose the item, and create five widgets via YAML.
+
+16
+00:02:10,000 --> 00:02:18,000
+All set. Exit fullscreen, save the page, and go into runtime mode. Now we have our two new rows: the cells and the Masonry standalone widgets.
+
+17
+00:02:18,000 --> 00:02:26,000
+They span the row because there’s enough space. The layout looks slightly different due to the widget types — cell-type above, standalone below.
+
+18
+00:02:26,000 --> 00:02:34,000
+Let’s test the responsive behavior using the developer tools device simulator. As space decreases, the cells shift to the next line instead of shrinking too much.
+
+19
+00:02:34,000 --> 00:02:44,000
+On smartphone portrait the cells arrange two per row while Masonry shows one widget per row. Both are responsive, but with different tolerances.
+
+20
+00:02:44,000 --> 00:02:54,000
+We don’t control those tolerances — the system handles it automatically. If you want controlled responsiveness, use the row/column block.
+
+21
+00:02:54,000 --> 00:03:04,000
+Rotate the screen and you’ll see three cells on one row and two on the next, while Masonry may show four widgets one row and one on the other.
+
+22
+00:03:04,000 --> 00:03:12,000
+Try an iPad in portrait and landscape — cells and Masonry behave consistently, adapting to device size and rotation.
+
+23
+00:03:12,000 --> 00:03:20,000
+Fundamentally they’re widget blocks that behave similarly but with different tolerance levels, so they can look slightly different on some sizes.
+
+24
+00:03:20,000 --> 00:03:30,000
+Important: we can’t control this automatic behavior the way we can with rows and columns where we set breakpoints ourselves.
+
+25
+00:03:30,000 --> 00:03:38,000
+That’s it for this video. It’s a bit shorter than usual because we finished the responsive layout topic by covering cells and the Masonry block.
+
+26
+00:03:38,000 --> 00:03:48,000
+Both are fully responsive and handled automatically by the system, letting us create interfaces that adapt to the device that’s using them.
+
+27
+00:03:48,000 --> 00:03:58,000
+In the next videos we’ll continue with layout pages, looking at fixed layouts — useful when the device never changes size, like a tablet mounted on a wall.
+
+28
+00:03:58,000 --> 00:04:08,000
+With a fixed layout we size the interface precisely for that tablet and position items absolutely. We’ll cover this in the next video.
+
+29
+00:04:08,000 --> 00:04:16,000
+Thanks for watching, and if you made it to the end I really appreciate it. See you in the next video.
+
+30
+00:04:16,000 --> 00:04:21,000
+Bye everyone!

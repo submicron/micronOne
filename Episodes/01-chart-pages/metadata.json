@@ -1,0 +1,26 @@
+{
+  "episode_number": 1,
+  "title": "Chart Pages in OpenHAB",
+  "slug": "01-chart-pages",
+  "series": "OpenHAB in Pillole",
+  "language": "en",
+  "original_language": "it",
+  "publish_date": "2025-07-15",
+  "duration_seconds": 420,
+  "authors": ["Your Name"],
+  "contributors": ["Tech Reviewer Name"],
+  "version": "v1",
+  "status": "published",
+  "tags": ["openhab", "charts", "persistent", "domotixduino"],
+  "openhab_version": "3.x/4.x (tested on 3.4)",
+  "config_files": [
+    "05-assets/config/openhab_items.chart-pages.items",
+    "05-assets/config/openhab_pages.chart-pages.json"
+  ],
+  "youtube": {
+    "video_id": "",
+    "thumbnail": "06-final/02-thumbnail.png",
+    "privacy": "public"
+  },
+  "notes": "Include sample persistence rules and aggregate examples."
+}
